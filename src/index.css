@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles for warm, calm aesthetic */
+@layer base {
+  body {
+    @apply bg-cream-50 text-gray-800 antialiased;
+  }
+
+  h1 {
+    @apply text-3xl font-serif font-bold text-warm-rust mb-4;
+  }
+
+  h2 {
+    @apply text-2xl font-serif font-semibold text-warm-rust mb-3;
+  }
+
+  h3 {
+    @apply text-lg font-serif font-semibold text-warm-terracotta mb-2;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-warm-sage text-white rounded-lg font-medium hover:bg-opacity-90 transition-all duration-200 shadow-sm;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-cream-200 text-gray-700 rounded-lg font-medium hover:bg-cream-300 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-cream-200 p-4 hover:shadow-md transition-shadow duration-200;
+  }
+
+  .card-warm {
+    @apply bg-warm-beige bg-opacity-40 rounded-lg shadow-sm border border-warm-sand p-4;
+  }
+
+  .rhythm-section {
+    @apply mb-6 p-4 bg-warm-beige bg-opacity-30 rounded-lg border-l-4 border-warm-ochre;
+  }
+}
